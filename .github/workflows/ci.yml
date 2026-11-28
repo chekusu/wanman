@@ -13,7 +13,7 @@ concurrency:
 jobs:
   ci:
     name: typecheck + test
-    runs-on: ubuntu-latest
+    runs-on: hayabuild-linux
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
